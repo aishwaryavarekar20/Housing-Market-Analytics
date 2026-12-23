@@ -34,8 +34,14 @@ The project has three dashboards:
 - Economic fields (inflation, interest, yield) are averaged by house type.
 - Add data types, primary keys, and any relationships between tables here.
 
-Dashboard 
+DASHBOARD 1 
+<img width="1279" height="716" alt="Hosing Dashboard 1" src="https://github.com/user-attachments/assets/0354911e-326f-4ed7-a7ea-cfb1eb3808c0" />
 
+DASHBOARD 2
+<img width="1276" height="707" alt="Hosing Dashboard 2" src="https://github.com/user-attachments/assets/5181f417-ec78-4d48-bdc0-5c9d40d0c536" />
+
+DASHBOARD 3 
+<img width="1280" height="706" alt="Hosuing Dashboard 3" src="https://github.com/user-attachments/assets/f41a50d3-73e3-41c8-a2eb-d6afd71bb7ea" />
 
 
 ## Tools Used
